@@ -1,0 +1,17 @@
+MowMate Scheduling
+
+New customers can sign up online at mowmate.example.com, by phone at 555-MOW-MATE, or by email
+at hello@mowmate.example.com. Service typically begins within 3-5 business days of signup.
+
+Service days are assigned by neighborhood route. Most customers are mowed on the same weekday
+each visit (for example, every Tuesday). You will be notified of your assigned day at signup.
+
+To skip a visit, contact us at least 24 hours before your scheduled service day. Skipped visits
+are not charged. Skips requested with less than 24 hours notice may incur a $15 trip fee if the
+crew has already been dispatched.
+
+To cancel service, provide at least 7 days written notice. There are no cancellation fees. Prepaid
+seasonal customers will be refunded for unused visits minus any discount applied.
+
+We do not require customers to be home during service. Please ensure gates are unlocked and pets
+are secured indoors on service days.

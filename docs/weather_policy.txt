@@ -1,0 +1,16 @@
+MowMate Weather Policy
+
+We do not mow in the rain. If it is actively raining at the scheduled service time, we will reschedule
+to the next available day, typically within 48 hours.
+
+If the lawn is too wet from recent rain (puddles, saturated soil), we may also reschedule to protect
+the turf from ruts and scalping. In prolonged wet periods, service may be delayed by several days.
+
+Extreme heat: when temperatures exceed 100F, crews may start earlier in the morning or split routes
+across multiple days. Customers will be notified of any schedule shift.
+
+Winter: mowing service runs from mid-March through late October in our service area. We do not mow
+during winter months. Winter services available: snow removal (separate contract).
+
+Severe weather (thunderstorms, high winds, hail): crews will not operate equipment outdoors. Missed
+visits due to severe weather are rescheduled at no extra charge.
